@@ -1,0 +1,10 @@
+{
+  "clipe": "camara_2_right_3s",
+  "area_referencia_px": 3636.0,
+  "quadros_com_oclusao": 272,
+  "SeC_area_relativa_media": 0.709,
+  "SeC_area_relativa_min": 0.569,
+  "Proposto_area_relativa_media": 1.05,
+  "Proposto_area_relativa_min": 0.978,
+  "Proposto_area_relativa_max": 1.226
+}
