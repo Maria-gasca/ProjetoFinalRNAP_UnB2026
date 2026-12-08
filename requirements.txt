@@ -1,0 +1,6 @@
+# Parte 2 (método proposto, CPU)
+opencv-python
+numpy
+pandas
+matplotlib
+# Parte 1 (SeC, GPU): dependências instaladas no notebook (torch==2.5.1, transformers==4.42.3, peft==0.11.1, ...)
