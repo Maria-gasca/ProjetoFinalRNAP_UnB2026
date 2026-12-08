@@ -1,0 +1,15 @@
+{
+  "video": "camara_1_frontal.avi",
+  "inicio_s": 9.0,
+  "quadros": 300,
+  "gpu": "Tesla T4",
+  "carga_modelo_s": 66.3,
+  "propagacao_s": 380.9,
+  "quadros_por_segundo": 0.79,
+  "vram_pico_gb": 11.07,
+  "maskmem": 10,
+  "prompt": {
+    "points": null,
+    "box": "172,205,218,262"
+  }
+}
