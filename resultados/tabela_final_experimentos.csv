@@ -1,0 +1,6 @@
+clipe,descricao,quadros_ocluidos,area_SeC,area_proposto,IoU_SeC,IoU_fecho_convexo,IoU_mem_sem_alinhamento,IoU_proposto,IoU_regiao_oculta_proposto
+camara_1_frontal_3s,"Frontal, peça longa",174.0,0.664,1.035,0.524,0.724,0.878,0.962,0.92
+camara_0_left_3s,"Esquerda, peça longa",175.0,0.689,1.039,0.571,0.725,0.861,0.95,0.89
+camara_2_right_3s,"Direita, peça longa",272.0,0.709,1.05,0.654,0.699,0.896,0.964,0.902
+camara_1_frontal_9s,"Frontal, peça pequena",143.0,0.809,1.023,0.179,0.447,0.797,0.898,0.878
+MEDIA_DOS_CLIPES,,191.0,0.718,1.037,0.482,0.649,0.858,0.943,0.898
