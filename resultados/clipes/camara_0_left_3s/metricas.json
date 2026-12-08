@@ -1,0 +1,15 @@
+{
+  "video": "camara_0_left.avi",
+  "inicio_s": 3.0,
+  "quadros": 300,
+  "gpu": "Tesla T4",
+  "carga_modelo_s": 67.2,
+  "propagacao_s": 391.9,
+  "quadros_por_segundo": 0.77,
+  "vram_pico_gb": 11.07,
+  "maskmem": 10,
+  "prompt": {
+    "points": null,
+    "box": "398,162,443,229"
+  }
+}
