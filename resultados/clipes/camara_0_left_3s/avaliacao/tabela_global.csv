@@ -1,0 +1,5 @@
+metodo,iou_amodal,iou_regiao_oculta
+SeC (somente visível),0.5709086273782369,0.0
+Fecho convexo,0.7250826074806481,0.3706334194900595
+Memória sem alinhamento,0.8614251576475347,0.70769514343759
+Proposto (memória + alinhamento),0.9499461950227668,0.8900828472473818
